@@ -1,0 +1,32 @@
+{
+  "name": "stalker-ai",
+  "version": "1.0.0",
+  "private": "true",
+  "scripts": {
+    "dev": "next dev",
+    "dev:tunnel": "concurrently \"next dev\" \"wait-on http://localhost:3000 && ngrok http 3000\"",
+    "tunnel": "ngrok http 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "ngrok": "^5.0.0-beta.2",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.2.2",
+    "wait-on": "^7.2.0"
+  }
+}
+
